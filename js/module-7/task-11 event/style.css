@@ -1,0 +1,14 @@
+body {
+  font-family: sans-serif;
+}
+
+button {
+  padding: 8px 16px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.selected {
+  background-color: #f9a825;
+  color: #ffffff;
+}
