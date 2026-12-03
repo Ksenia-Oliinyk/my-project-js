@@ -1,0 +1,24 @@
+.card {
+  width: 200px;
+  padding: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-family: sans-serif;
+}
+
+.card.featured {
+  border-color: #f9a825;
+  background-color: #fff8e1;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background-color: #f9a825;
+  color: #ffffff;
+}
+
+.hidden {
+  display: none;
+}
